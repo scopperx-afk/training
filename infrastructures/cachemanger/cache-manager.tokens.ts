@@ -1,0 +1,1 @@
+export const CACHE_MANAGER_OPTIONS = Symbol('CACHE_MANAGER_OPTIONS');
